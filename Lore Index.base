@@ -1,0 +1,35 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.name != "Home"
+    - file.name != "README"
+    - file.name != "Open Questions"
+    - not:
+        - file.inFolder("Templates")
+    - not:
+        - file.inFolder("Atlas")
+properties:
+  note.status:
+    displayName: Status
+  note.description:
+    displayName: Description
+views:
+  - type: table
+    name: All notes
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - description
+  - type: table
+    name: Speculation & proposals
+    filters:
+      or:
+        - note.status == "speculation"
+        - note.status == "proposal"
+    order:
+      - file.name
+      - file.folder
+      - description

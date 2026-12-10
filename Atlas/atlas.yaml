@@ -1,0 +1,19 @@
+# Reprobates Atlas settings. See Atlas/README.md.
+epoch_label: "Story begins (2045)"
+days_per_year: 365
+eras:
+  - { name: "Before CHIMÈRE", start_year: -40, end_year: -23, color: "#6b7280" }
+  - { name: "The Program", start_year: -22, end_year: -19, color: "#3b82f6" }
+  - { name: "The Silent War", start_year: -18, end_year: -8, color: "#b91c1c" }
+  - { name: "La Trêve", start_year: -7, end_year: 5, color: "#a16207" }
+timelines:
+  - { slug: chimere, name: "CHIMÈRE & the state", color: "#3b82f6", description: "The government program, its leak, and the Revenants" }
+  - { slug: underworld, name: "The underworld", color: "#b91c1c", description: "Syndicates, the Ledger, La Trêve" }
+  - { slug: main-story, name: "Main story", color: "#d4a017", description: "The playable arc, 2045 onward" }
+calendar: null
+root_location: "[[Sainte-Véronique]]"
+calendars:
+  - slug: gregorian
+    name: Gregorian
+    year_zero_offset: 2045
+active_calendar: gregorian
