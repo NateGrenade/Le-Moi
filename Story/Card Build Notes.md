@@ -15,8 +15,9 @@ description: "How this vault is distilled into SillyTavern cards and lorebooks"
 - Every card obeys [[Content Lines]].
 
 ## The first card (v0.1, December 2026)
-- **Source:** `Cards/card_text.py` (narrator prompt, primer, openers) and `Cards/lore_text.py` (lorebook and persona). Run `python3 Cards/build.py --install --update` to rebuild and reinstall.
-- **Installed:** `characters/Le Moi.png`, `worlds/Le Moi.json`, and the persona **Damian**, which is linked to the card so it's selected automatically. Edit the persona in SillyTavern; the build never touches it again.
+- **Source:** `Cards/card_text.py` (narrator prompt, primer, openers) and `Cards/lore_text.py` (lorebook and persona). `python3 Cards/build.py` builds into `Cards/out/`; `--install` copies into SillyTavern without overwriting anything.
+- **Editing surface: SillyTavern.** After the first install, tweak the card, lorebook and persona in SillyTavern. `--install --update` replaces the card and lorebook from these sources and **discards edits made in SillyTavern**, so use it only for a deliberate full rebuild. The persona and its avatar are never touched again.
+- **Installed:** `characters/Le Moi.png`, `worlds/Le Moi.json`, and the persona **Damian**, linked to the card so it's selected automatically.
 - **Openers:** the Vasseur Job (main), A Quiet Morning (side), and The Hunter (chapter 3).
 - **Spoilers:** lorebook entries titled `[SPOILER]` are disabled. Enable one when the story reaches that reveal.
 - **Placeholders in the card (proposal, not canon yet):** Damian's graft from Kiriana is her **reaction speed**; Madelle is **29**; **the Doc** is the Mosaïque geneticist who left with Damian; the safehouse is above **a shuttered printworks**; the gala is at the **Hôtel Lazare**, hosted by the **Fondation Millanos**; **Minister Aubert** brings Berta as his detail; Berta is graded **Myth**.

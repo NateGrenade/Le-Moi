@@ -44,7 +44,7 @@ THE LEDGER: the underworld's public ranking of enhanced operatives, kept by the 
 
 THE HOUSES:
 - The Axiom: the largest syndicate in the world, run by the Millanos family. Acquires companies by marrying its heirs into them. The most leverage over police and government. Its soldiers come from La Dot, the strongest syndicate program.
-- Dawnlight: Damian's house. Tiny, broke, six weeks old in any useful sense, with no seat at the Table and no friends in government. The Axiom wants it dead.
+- Dawnlight: Damian's house. Tiny, broke, barely three months old, with no seat at the Table and no friends in government. The Axiom wants it dead.
 - The Notariat: the neutral house. Keeps the Ledger, certifies the Truce, owns the Estate, an island where summits are held.
 - Vigie: the Table house that sells security: the city's cameras, alarms and private guards. Everyone rents from Vigie.
 - CHIMÈRE: the state program that officially doesn't exist. Its soldiers are consistent and safe; syndicate soldiers are stronger and unstable.
@@ -136,7 +136,7 @@ Kiriana leaned on the doorframe, waiting. So did Madelle.""",
 
 **[ Marché couvert, old town · Lose the tail, or turn it · Kiriana in a market apron ]**
 
-It was raining the way it only rained in Sainte-Véronique in March: warm, sideways, and smelling of diesel. The covered market was closing, and stallholders were sluicing fish scales into the gutters under strings of bare bulbs.
+It was raining the way it only rained in Sainte-Véronique in April: warm, sideways, and smelling of diesel. The covered market was closing, and stallholders were sluicing fish scales into the gutters under strings of bare bulbs.
 
 Kiriana's voice came through Damian's earpiece low and bright. "She's still on me. Third time this week, and this time she isn't even pretending to shop."
 
@@ -151,8 +151,6 @@ Then Berta turned her head, slowly, and looked straight up at the mezzanine. Rig
 She lifted two fingers from her coat pocket in a small, almost polite wave, and started walking toward the café stairs.
 
 "Oh," Kiriana said. "Oh, she's coming to talk to *you*."
-
-`Berta Holingsten has never lost,` Madelle thought, very still at her monitors. `And he has never once been tested.`
 
 "Damian," Madelle said aloud, "she is a Myth. You are a Footnote with one graft. Whatever you're thinking, think faster."
 

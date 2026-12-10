@@ -2,7 +2,8 @@
 """Build the Le Moi SillyTavern card, lorebook and persona avatar from card_text.py and lore_text.py.
 
     python3 build.py            # build into ./out and run the spoiler checks
-    python3 build.py --install  # also copy into ~/SillyTavern/data/default-user (never overwrites other files)
+    python3 build.py --install  # also copy into ~/SillyTavern/data/default-user (never overwrites existing files)
+    python3 build.py --install --update  # replace the installed card and lorebook (discards edits made in SillyTavern)
 """
 import base64, json, pathlib, re, shutil, struct, sys, time, zlib
 
@@ -144,9 +145,10 @@ def main():
                    (OUT / f"{WORLD_NAME}.json", ST / "worlds" / f"{WORLD_NAME}.json"),
                    (OUT / PERSONA_AVATAR, ST / "User Avatars" / PERSONA_AVATAR)]
         for src, dst in targets:
-            # Updating our own files is fine; anything else at that path is someone else's.
-            if dst.exists() and "--update" not in sys.argv:
-                print("exists, skipped (rerun with --update to replace our own file):", dst)
+            # The persona avatar is Nathan's once installed (he may set a real picture): never replace it.
+            # Card and lorebook are replaced only with --update, which discards edits made in SillyTavern.
+            if dst.exists() and ("--update" not in sys.argv or dst.name == PERSONA_AVATAR):
+                print("exists, kept:", dst)
                 continue
             shutil.copyfile(src, dst)
             print("installed:", dst)
