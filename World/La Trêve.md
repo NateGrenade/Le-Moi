@@ -19,7 +19,7 @@ description: "2038: the 'ceasefire' (really a surrender) between city officials 
 ## The Table
 "The Table" is the signatory houses, the syndicates that count. [[The Axiom]] sits at its head. The other seats are still open.
 
-Small, DIY outfits like [[Dawnlight]] are **not** at the Table. They work under a signatory's patronage, or as unaligned houses that every side tolerates until they don't. **(Proposal)** Earning a seat is Dawnlight's long game.
+Small outfits like [[Dawnlight]] are **not** at the Table. They work under a signatory's patronage, or as unaligned houses that every side tolerates until they don't. **(Proposal)** Earning a seat is Dawnlight's long game.
 
 ## Leverage
 Some houses, and only some, hold leverage over the police and the government. The Axiom holds the most.

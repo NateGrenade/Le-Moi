@@ -18,6 +18,11 @@ aliases: ["Axiom", "the Millanos"]
 - **[[Xenna]]** (Amelia Millanos) is its disowned heir and wants it broken.
 - **A pharmaceutical front** that manufactures enhancement compounds behind ordinary products, which is what [[Cassandra Vasseur]] stumbled onto. The front's name is still open.
 
+## Dawnlight (canon)
+[[Dawnlight]] broke away from the Axiom, violently, over [[Mosaïque]]. The Axiom hates it and considers it a massive threat: a process that lets anyone take the best soldiers' genetics would erase the edge that keeps the Axiom on top. On top of that, Dawnlight is sheltering [[Kiriana]], whom the Axiom regards as its property.
+
+**(Proposal)** The hypocrisy: the Axiom built its position by seeding rivals with stolen research. It is now afraid of the same thing being done to it.
+
 ## Four layers of the house
 - **Face:** philanthropy, shipping, pharmaceuticals, weddings in the society pages.
 - **Mask:** "the Axiom," a name spoken quietly.

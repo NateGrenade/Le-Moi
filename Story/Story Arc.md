@@ -19,6 +19,10 @@ timelines: [main-story]
 5. **The Estate.** [[Xenna]]'s offer, and [[The Ring Game]].
 6. **Endgame.** The Axiom, the Table, [[Ariane]]'s secret, and, in the distance, [[The Revenant]].
 
+**Prologue (proposal):** *The Shelter.* [[Kiriana]] runs from the Axiom and [[Damian]] takes her in. This could be played as an opener, or told only through the other openers' *Previously…* recaps.
+
+**Recurring thread (proposal):** the grafts. Each chapter, Damian has a chance to take tissue from a top soldier: Berta, a White Fang operative, an Axiom Dowry, and, finally, the question of Kiriana. See [[Mosaïque]].
+
 **Side openers:** a quiet day in the city, a Ledger summit at the Notariat, a recruitment.
 
 ## Narrator (canon direction)

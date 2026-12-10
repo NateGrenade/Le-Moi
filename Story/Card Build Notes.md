@@ -11,4 +11,5 @@ description: "How this vault is distilled into SillyTavern cards and lorebooks"
   - **Narrow-keyword entries** for twists ([[Ariane]], [[Madelle]]'s secret, the Axiom's long game), so the narrator can't spoil them early. Openers set after a reveal state it in their own *Previously…*.
 - **Files:** new files only, under `~/SillyTavern/data/default-user/`. Never overwrite the source cards.
 - **Format:** import as a JSON card with no source images.
+- **{{user}} is [[Damian]].** His fixed facts (ex-Axiom, the splice program, Kiriana) go in a SillyTavern persona and a lorebook entry, so the world knows them. The narrator still never decides what Damian says or does. Side effects of his grafts can be described as sensations happening *to* him, but never as his choices.
 - Every card obeys [[Content Lines]].

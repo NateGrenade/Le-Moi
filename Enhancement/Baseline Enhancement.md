@@ -15,7 +15,7 @@ Every program, whether [[CHIMÈRE]], [[La Dot]] or the cruder syndicate imitatio
 ## How the programs differ (canon)
 - **The state** is consistent and safety-first, with capped ceilings.
 - **Syndicates** reach higher ceilings, but results vary and costs are higher.
-- **DIY outfits** like [[Dawnlight]] have no real program at all.
+- **Small outfits** have rough programs or none. [[Dawnlight]]'s [[Mosaïque]] is small, but it's the one the Axiom fears most.
 
 ## Limits (status: proposal, to be settled)
 - Soldiers are near-superhuman, not superhuman. A top soldier is the best human athlete times two or three, not a tank.

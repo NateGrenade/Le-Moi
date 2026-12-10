@@ -18,7 +18,9 @@ In French, *la dot* is a dowry. The Axiom acquires houses through marriage, and 
 - **Results:** devastating soldiers who are unstable, prone to excess and overkill, and haunted by the selves the program wrote over.
 
 ## Kiriana and La Dot
-Kiriana was a Dowry. The marriage her contract was tied to collapsed, and she ended up with [[Dawnlight]]. How that happened is still open.
+**Canon:** Kiriana was an Axiom soldier who tried to escape. [[Damian]] took her in and sheltered her, which set [[Dawnlight]] against the Axiom from the start.
+
+Open: whether a Dowry marriage was involved, what she was running from in particular, and how far she got before Damian found her.
 
 The Axiom considers her **stolen property** and has a standing claim on her.
 

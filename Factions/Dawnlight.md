@@ -1,17 +1,28 @@
 ---
 status: canon
-description: "{{user}}'s syndicate: small, DIY, rising, not at the Table, no leverage over the state"
+description: "{{user}}'s syndicate: a small, violent breakaway from the Axiom, with its own banned splice program. Not at the Table"
 type: faction
 ---
 # Dawnlight
 
-**Canon:** {{user}}'s organisation. It is small and runs a do-it-yourself operation. It has no real enhancement program and no leverage over the police or government.
+## Canon (from Nathan)
+- **Organisation:** {{user}}'s ([[Damian]]'s). It is small and has no leverage over the police or government.
+- **Origin:** an offshoot of [[The Axiom]].
+- **Program:** Dawnlight has its own small, rough enhancement program, [[Mosaïque]], which splices the best soldiers' DNA into one body. Damian is its best product.
+- **The Axiom's view:** it hates Dawnlight and considers it a massive threat. See [[#The split]].
+- **[[Kiriana]]:** she tried to escape the Axiom and Damian sheltered her, which put the two houses at odds from the start.
 
-**Proposal:**
-- **The pitch:** the best agents per head in [[Sainte-Véronique]]. Dawnlight works contracts for any side (sometimes the bad guys, sometimes the worse ones), because it can't afford principles yet.
-- **Leader:** [[The Patron]] ({{user}}).
-- **Its edge:** [[Kiriana]], an enhanced operative Dawnlight could never have built itself.
-- **Its weakness:** no seat at [[La Trêve#The Table|the Table]], no patron house, and no state contacts. Every larger player can crush it if it becomes worth the trouble.
-- **Long game:** earn a seat at the Table.
-- **Standing threat:** [[The Axiom]] considers Kiriana stolen property. See [[La Dot]].
-- **Operations:** run from a control room, with agents in the field on earpieces and a second handler, [[Madelle]], who wants every job clean.
+## The split
+**Canon:** the Axiom shut the splice idea down as too dangerous to the balance of power. When it learned Damian had kept working on it in secret, things went south, and the two severed. It wasn't peaceful. Since then the Axiom has treated Dawnlight as a thorn it can't pull out.
+
+**Open:**
+- When did the split happen, relative to Kiriana's escape?
+- Who left with Damian?
+- What did the fighting cost each side?
+
+## Ideas to consider (status: proposal)
+- **Reputation:** the most dangerous agents per head in [[Sainte-Véronique]]. Dawnlight takes contracts for any side because it can't afford principles yet.
+- **Weakness:** no seat at [[La Trêve#The Table|the Table]] and no state contacts. The largest house in the city wants it dead.
+- **Long game:** earn a seat at the Table, or make the Table irrelevant.
+- **Operations:** jobs run from a control room, with agents in the field on earpieces and a second handler, [[Madelle]], who wants every job clean.
+- **Why it's still alive:** possibly the dead man's switch described in [[Mosaïque]].

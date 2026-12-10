@@ -17,5 +17,5 @@ card_style: enigma
 
 **Provisional:**
 - Age 31.
-- **Her offer:** she approaches [[The Patron]] with the Estate invitation. Help her take the rings, and she'll help Dawnlight to a seat at the Table.
+- **Her offer:** she approaches [[Damian]] with the Estate invitation. Help her take the rings, and she'll help Dawnlight to a seat at the Table.
 - **Her own question:** is she escaping the Millanos, or becoming them?
