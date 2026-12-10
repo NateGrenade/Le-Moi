@@ -13,3 +13,10 @@ description: "How this vault is distilled into SillyTavern cards and lorebooks"
 - **Format:** import as a JSON card with no source images.
 - **{{user}} is [[Damian]].** His fixed facts (ex-Axiom, the splice program, Kiriana) go in a SillyTavern persona and a lorebook entry, so the world knows them. The narrator still never decides what Damian says or does. Side effects of his grafts can be described as sensations happening *to* him, but never as his choices.
 - Every card obeys [[Content Lines]].
+
+## The first card (v0.1, December 2026)
+- **Source:** `Cards/card_text.py` (narrator prompt, primer, openers) and `Cards/lore_text.py` (lorebook and persona). Run `python3 Cards/build.py --install --update` to rebuild and reinstall.
+- **Installed:** `characters/Le Moi.png`, `worlds/Le Moi.json`, and the persona **Damian**, which is linked to the card so it's selected automatically. Edit the persona in SillyTavern; the build never touches it again.
+- **Openers:** the Vasseur Job (main), A Quiet Morning (side), and The Hunter (chapter 3).
+- **Spoilers:** lorebook entries titled `[SPOILER]` are disabled. Enable one when the story reaches that reveal.
+- **Placeholders in the card (proposal, not canon yet):** Damian's graft from Kiriana is her **reaction speed**; Madelle is **29**; **the Doc** is the Mosaïque geneticist who left with Damian; the safehouse is above **a shuttered printworks**; the gala is at the **Hôtel Lazare**, hosted by the **Fondation Millanos**; **Minister Aubert** brings Berta as his detail; Berta is graded **Myth**.

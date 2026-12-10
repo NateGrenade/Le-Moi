@@ -6,7 +6,8 @@ description: "Running list of undecided points, grouped by what we workshop next
 
 ## Next up
 - [ ] **[[Drift]]:** is Empathy in or out?
-- [ ] **Kiriana's Drift**, and which trait Damian took from her.
+- [ ] **Kiriana's Drift**, and which trait Damian took from her (the card uses reaction speed as a placeholder).
+- [ ] **Card placeholders** to confirm or replace: see [[Card Build Notes#The first card (v0.1, December 2026)]].
 
 ## Workshop
 - [ ] **Who left the Axiom with Damian?** A couple of people. **Canon direction:** one is the Mosaïque doctor. If [[Madelle]] is the other, her betrayal hurts more than if she joined later.

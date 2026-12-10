@@ -3,3 +3,5 @@
 .trash/
 .DS_Store
 .collab
+
+__pycache__/
