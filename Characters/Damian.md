@@ -22,7 +22,7 @@ aliases: ["{{user}}"]
 - **What he knows:** he knows *of* [[Xenna]], who is a real big dog. At the start he knows nothing about [[Ariane]].
 - **His role over time:** he works in the field a lot at first. As Dawnlight grows he moves toward leading from the shadows.
 - **His arc in power:** he's an underdog for a long while, because he is uniquely wrecking his own body. Late-game versions of him can be a bit of a power fantasy, but he still has limits. The real challenge is [[The Revenant]].
-- **Ledger grade (proposal):** a **Footnote** when the story opens. See [[The Ledger#Grades of the main cast]].
+- **Ledger grade:** a **Footnote** when the story opens. See [[The Ledger#Grades of the main cast]].
 
 ## The central tension (canon)
 He literally rips his own DNA apart and replaces it with other people's, for no purpose but better "stats" and abilities, with no regard for who he fundamentally is.
@@ -55,4 +55,4 @@ Open: which trait he took from her.
 
 ## Ideas to consider (status: proposal)
 - **The name is ironic.** [[CHIMÈRE]] means chimera, an animal spliced from others. The state named its program after something it never built. Damian is the actual chimera.
-- **Drift.** [[Drift]] grows as the self erodes, and nobody erodes the self faster than Damian. He could show it early, at a grade where nobody should.
+- **Drift (canon: he gets it).** [[Drift]] grows as the self erodes, and nobody erodes the self faster than Damian. **(Proposal)** He shows it early, at a grade where nobody should.

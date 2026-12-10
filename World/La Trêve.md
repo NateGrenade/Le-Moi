@@ -17,7 +17,7 @@ description: "2038: the 'ceasefire' (really a surrender) between city officials 
 6. **Arbitration.** Disputes go to [[The Notariat]], which keeps the Ledger and certifies the Truce.
 
 ## The Table
-"The Table" is the signatory houses, the syndicates that count. [[The Axiom]] sits at its head. The other seats are still open.
+"The Table" is the signatory houses, the syndicates that count. [[The Axiom]] sits at its head. [[Vigie]] holds another seat. The rest are still open.
 
 Small outfits like [[Dawnlight]] are **not** at the Table. They work under a signatory's patronage, or as unaligned houses that every side tolerates until they don't. **(Proposal)** Earning a seat is Dawnlight's long game.
 

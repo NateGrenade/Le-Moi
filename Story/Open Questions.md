@@ -5,13 +5,12 @@ description: "Running list of undecided points, grouped by what we workshop next
 # Open Questions
 
 ## Next up
-- [ ] **The two lowest [[The Ledger|Ledger]] grades:** Footnote and Whisper are proposals.
-- [ ] **[[Drift]]:** is Empathy in or out? Do the Long Second and Smudge stay? Can Mosaïque splice a Drift? (Proposal: no.)
+- [ ] **[[Drift]]:** is Empathy in or out?
 - [ ] **Kiriana's Drift**, and which trait Damian took from her.
 
 ## Workshop
 - [ ] **Who left the Axiom with Damian?** A couple of people. **Canon direction:** one is the Mosaïque doctor. If [[Madelle]] is the other, her betrayal hurts more than if she joined later.
-- [ ] **Which group does [[The Revenant]] take over?** Not the Axiom. Proposal: a Table house that sells security and surveillance.
+- [ ] **Name of the Revenant's house:** [[Vigie]] is a proposal.
 - [ ] **His group's end goal:** a brain in a machine, or near-total modification?
 - [ ] **More houses at [[La Trêve#The Table|the Table]].**
 
