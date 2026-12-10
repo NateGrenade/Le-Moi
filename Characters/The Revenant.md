@@ -16,7 +16,14 @@ card_style: antagonist
 - He was wounded in the fighting between the government and the Revenants, and he needs time to get back into working shape.
 - **He wants to make the programs his own:** [[CHIMÈRE]], [[La Dot]], all of them.
 
+**Canon (current direction):**
+- **Not findable, for now.** He is in hiding.
+- **What he's doing:** building an organisation of his own, or taking over an established group from within.
+- **What his group pursues:** cybernetics, taken further than the Revenant Program ever went. The aim is to remove the human from the equation, perhaps by using the brain as a hyper-efficient processor inside a full cyborg or robot, or perhaps through modification so heavy that almost no tissue, and no self, is left. Still undecided.
+
 **Proposal:**
+- **His opposite is Damian.** Damian makes the body better out of other people's flesh. The Revenant wants to throw the flesh away. They give two answers to the same question.
+- **Taking over from within suits him.** A mind that is part AI, quietly steering someone else's organisation until it is his, is scarier than a new gang.
 - **Thematic role:** he is the endpoint of [[Themes|the theme]]. A [[The Ledger#Phantasm|Phantasm]] gives up the self by choice; his was taken from him. His animosity is the last scrap of self he has. It is the only thing that is *his*.
 - **Use in story:** he stays offstage for a long time, known only through rumours and aftermath. When he does appear, it should feel like the world changing.
-- **His name exists somewhere** in a file, or in someone's memory. Naming is the one weapon against something with no self, which makes it a possible endgame thread.
+- **(Later) his name exists somewhere** in a file, or in someone's memory. Naming is the one weapon against something with no self, which makes it a possible endgame thread.

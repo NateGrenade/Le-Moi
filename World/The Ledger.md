@@ -31,6 +31,10 @@ You rise by what you do. As you rise, the world stops caring who you were and kn
 ### Phantasm
 The few operatives who have become entirely their legend. A Phantasm's real identity is effectively gone, sometimes even to themselves. Phantasms are where [[Drift]] runs deepest. They are rare enough that the Table can name each of them.
 
+**Known Phantasm (canon):** **Secrète**, born Ariane, of [[The Axiom]], is among the five to ten most capable people in the setting. See [[Ariane]].
+
+**(Proposal)** The Ledger itself only dates from 2038, but she became a legend in 2027. When the Ledger was founded, hers was one of the first names entered at Phantasm.
+
 ## Off-Ledger
 These are operatives the Ledger cannot or will not grade:
 - unregistered enhanced operatives, who are fair game;

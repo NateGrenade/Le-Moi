@@ -1,29 +1,42 @@
 ---
 status: canon
-description: "{{user}}: head of Dawnlight, ex-Axiom soldier who splices the best soldiers' DNA into himself. 'A super soldier among super soldiers'"
+description: "{{user}}: 24, head of Dawnlight, ex-Axiom soldier splicing the best soldiers' DNA into himself. One graft so far: Kiriana's"
 type: character
 role: "Head of Dawnlight; protagonist of the first story"
 affiliation: ["[[Dawnlight]]", "[[The Axiom]]"]
+born_year: -24
 card_style: protagonist
 aliases: ["{{user}}"]
 ---
 # Damian
 
-**Canon (from Nathan):**
-- Damian is {{user}}, the main character of the first story in this world, and the head of [[Dawnlight]].
-- He was an Axiom soldier, and an average one. He felt the Axiom had grown complacent: constant small squabbles that went nowhere, and no way for him to rise. He was bored and sick of the mundane.
-- He is the best product of Dawnlight's own program, [[Mosaïque]]: he mashes together the DNA of the best soldiers and augments himself, over and over.
-- The Axiom shut the idea down as too dangerous. When it learned he was working on it in secret anyway, things went south, and the split that followed was not peaceful. See [[Dawnlight#The split]].
-- His goal is to collect DNA from the greatest super soldiers and take the best genetics in every field. Combining the strength genetics of ten top soldiers, for example, would give him unrivalled capability: **"a super soldier among super soldiers."**
-- He is a "himself, right now, right here" kind of man. He cares about rising through the ranks and taking control of the city.
-- When [[Kiriana]] tried to escape the Axiom, he took her in and sheltered her. That put Dawnlight at odds with the Axiom from the start.
+## Canon (from Nathan)
+- **Who he is:** {{user}}, the main character of the first story in this world, and the head of [[Dawnlight]]. He is **24**: young enough for ambition, old enough to have real experience.
+- **His past:** he was an Axiom soldier, and an average one. He felt the Axiom had grown complacent, stuck in constant small squabbles that went nowhere, and that he would never rise there. He was bored and sick of the mundane.
+- **His program:** he is the best product of Dawnlight's own program, [[Mosaïque]], which mashes together the best soldiers' DNA and augments one body over and over.
+- **The split:** the Axiom shut the idea down. When it learned he was still working on it in secret, things went south, and on **25 December 2044** he split from the Axiom. It was not peaceful. See [[Dawnlight#The split]].
+- **Surviving the Axiom:** it tried to kill him, and he escaped. He's slippery and crafty, and the Axiom doesn't have the resources to send ten soldiers after one man. It would have to find him first. As soon as he realised he was in danger, he set up a **dead man's switch**: if he dies, the Mosaïque process goes out to every house in the city. Now he's hard to kill on a whim.
+- **His goal:** collect DNA from the greatest super soldiers and take the best genetics in every field. **"A super soldier among super soldiers."** He's a "himself, right now, right here" kind of man who cares about climbing the ranks and taking control of the city.
+- **Kiriana:** he had never met her. They met by pure chance on **14 February 2045**, when she was running from the Axiom. He took her in and sheltered her.
+- **His one graft:** when the story opens he has spliced in exactly one, **Kiriana's**. It was the price she paid to be "saved."
+- **What he knows:** he knows *of* [[Xenna]], who is a real big dog. At the start he knows nothing about [[Ariane]].
+- **His role over time:** he works in the field a lot at first. As Dawnlight grows he moves toward leading from the shadows.
+- **His arc in power:** he's an underdog for a long while, because he is uniquely wrecking his own body. Late-game versions of him can be a bit of a power fantasy, but he still has limits. The real challenge is [[The Revenant]].
+- **Ledger grade:** to be settled after [[The Ledger]]'s grades are.
 
 ## The central tension (canon)
-He literally rips his own DNA apart and replaces it with other people's, for no purpose except better "stats" and abilities, with no regard for who he fundamentally is.
+He literally rips his own DNA apart and replaces it with other people's, for no purpose but better "stats" and abilities, with no regard for who he fundamentally is.
 
 **At what point does Damian stop thinking of himself as Damian?**
 
 He is [[Themes|the theme]] in its purest form. A [[The Ledger#Phantasm|Phantasm]] loses the self to a legend, and [[The Revenant]] had his taken from him. Damian is taking his apart himself, piece by piece, and calling it ambition.
+
+**His path is the theme too.** He starts as a man in the field with a name and a face. He ends as a shadow who leads, which is the rise of the Ledger lived out.
+
+## The price (canon, with a proposal reading)
+Kiriana fled a house that wanted her body for its genes (see [[Kiriana]]). The price of her shelter was her genes. **(Proposal)** Neither of them may want to look at that too closely.
+
+Open: did he name the price, or did she offer it? Which trait did he take?
 
 ## Four layers (status: proposal)
 - **Name:** Damian. For now, it's still the one thing that's entirely his.
@@ -32,12 +45,5 @@ He is [[Themes|the theme]] in its purest form. A [[The Ledger#Phantasm|Phantasm]
 - **Lights Off:** open. This is where the question lives.
 
 ## Ideas to consider (status: proposal)
-- **The irony of the name.** [[CHIMÈRE]] means chimera, an animal spliced from others. The state named its program for something it never built. Damian is the actual chimera.
+- **The name is ironic.** [[CHIMÈRE]] means chimera, an animal spliced from others. The state named its program after something it never built. Damian is the actual chimera.
 - **Drift.** [[Drift]] grows as the self erodes, and nobody erodes the self faster than Damian. He could show it early, at a grade where nobody should.
-- **Kiriana's genome.** One of the best soldiers in the city lives under his roof. Did he shelter her for *her*, or for her DNA? He might not be sure. That would mirror her own question about whether her loyalty is real.
-
-## Open
-- Age, and his current [[The Ledger|Ledger]] grade.
-- How many grafts he has taken when the story begins, and from whom.
-- Whether he works in the field himself or runs jobs from the control room, or both.
-- Whether he knew Kiriana, [[Xenna]], or anything of [[Ariane]]'s work while he was inside the Axiom.

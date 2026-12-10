@@ -1,12 +1,12 @@
 ---
 type: beat
 title: Dawnlight splits from the Axiom
-year: -2
-approx: true
+year: -1
+day: 359
 location: "[[Sainte-Véronique]]"
 characters: ["[[Damian]]"]
 timelines: [underworld]
-status: provisional
-description: "The Axiom discovers Damian's secret splice work; a violent split. (Date is a placeholder)"
+status: canon
+description: "25 Dec 2044. The Axiom finds Damian's secret splice work; a violent split. He escapes and sets a dead man's switch"
 ---
 See [[Dawnlight#The split]] and [[Mosaïque]].

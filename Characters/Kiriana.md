@@ -14,7 +14,10 @@ card_style: secondary
 **Proposal:** the details below, including her origin in [[La Dot]].
 
 ## How she came to Dawnlight
-**Canon:** she tried to escape the Axiom, and [[Damian]] took her in and sheltered her. That set Dawnlight against the Axiom from the start.
+**Canon:**
+- **Why she ran:** the Axiom judged her "capable" and selected her for its breeding program (see [[La Dot]]). She would have been made a forced consort to any soldier it chose, made to bear his child, and then put through it again, over and over. She didn't know that was her fate until she was chosen, and she ran out of sheer fear. She got out before it began.
+- **Meeting Damian:** on **14 February 2045** she ran into [[Damian]] by pure chance. He had split from the Axiom seven weeks earlier. He took her in and sheltered her, and that set Dawnlight against the Axiom from the start.
+- **The price:** she paid for her shelter with a graft. Her DNA is Damian's first and, so far, only splice. She fled a house that wanted her body for its genes, and her safety cost her genes.
 
 They meet as two adults: a fugitive and the man who harbours her. He is not her guardian. If there's a debt between them, it runs both ways, because sheltering her made Dawnlight a target.
 
@@ -39,7 +42,7 @@ A Dowry soldier with near-[[The Ledger|Myth]]-grade capability, and arguably [[T
 
 She doesn't know whether her loyalty to {{user}} is hers or the Dowry's leash attached to a new hand. She's afraid of both answers.
 
-**(Proposal)** Damian has a question of his own here: did he shelter her for her, or for her genome? See [[Mosaïque]].
+**(Proposal)** The graft complicates it. Did she pay a price, or did she give him something? Does he carry a piece of her now? See [[Mosaïque]].
 
 Her [[Drift]] is still open. **Mirror lag** has already started.
 

@@ -1,24 +1,30 @@
 ---
-status: proposal
-description: "Codename of the CHIMÈRE insider who stole the research for the Axiom in 2027 and 'died' in the Darse Fire"
+status: canon
+description: "Ariane, now the Phantasm 'Secrète': senior Axiom figure, the 2027 mole who stole CHIMÈRE's research. Top 5–10 in capability"
 type: character
-role: "The 2027 mole"
+role: "Axiom Phantasm; the 2027 mole"
 affiliation: ["[[The Axiom]]", "[[CHIMÈRE]]"]
-card_style: enigma
+aliases: ["Secrète"]
+card_style: antagonist
 ---
-# Ariane
+# Ariane (Secrète)
 
-**Canon:** the 2027 leak was a mole's work. **Proposal:** everything else here.
+## Canon (from Nathan)
+- **Ariane is her real name.** She's a mole.
+- **The heist:** in 2027 she stole [[CHIMÈRE]]'s super-soldier knowledge for [[The Axiom]], and immediately became a [[The Ledger#Phantasm|Phantasm]] under the name **Secrète**.
+- **Rank:** she sits high in the Axiom.
+- **Capability:** among the top five, or at least the top ten, in the whole setting. She is frightening.
+- **[[Damian]]** knows nothing about her at the start.
 
-Ariane is the codename (Ariadne, who led the way out of the labyrinth with a thread) of a senior [[CHIMÈRE]] researcher. Ariane's whole career was an identity built by [[The Axiom]].
-
-- **2027:** Ariane set [[The Darse Fire]] to cover the exfiltration of the program's research. The official record lists Ariane among the forty-one dead, one of whom was never identified.
-- **Afterwards:** Ariane's knowledge of the original research became the foundation of [[La Dot]]. If that holds, **the mole is the reason [[Kiriana]] exists.**
-- **Now:** unknown. Ariane may be dead, or living under yet another face.
-- **Who knows:** almost nobody, and CHIMÈRE still doesn't know who betrayed it.
+## Proposal
+- **The heist:** she covered it with [[The Darse Fire]]. The official record lists her among the forty-one dead. Ariane "died," and Secrète was born, which is the theme in one night.
+- **The stolen data:** the Axiom kept the complete data and seeded scraps to its rivals. That made [[La Trêve]] possible, and it built [[La Dot]]. **The mole is the reason [[Kiriana]] exists**, and the reason the breeding program does.
+- **Why so strong:** she may have been one of CHIMÈRE's first test subjects rather than a researcher. If so, she left with both the data and a body built on it, then optimised herself with the complete research.
+- **Her name is a weapon.** Almost nobody alive knows Secrète was ever Ariane. In a world where naming is power (see [[Themes]]), that name is one of the most dangerous secrets in the city.
+- **CHIMÈRE still doesn't know** who betrayed it.
 
 ## Four layers
-- **Name:** open.
-- **Face:** a respected scientist who died in a fire.
-- **Mask:** Ariane.
-- **Lights Off:** someone who has been other people for so long that the first one may be gone.
+- **Name:** Ariane.
+- **Face:** a CHIMÈRE insider who died in a fire.
+- **Mask:** Secrète.
+- **Lights Off:** open.

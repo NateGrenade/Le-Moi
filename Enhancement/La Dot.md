@@ -1,27 +1,21 @@
 ---
-status: proposal
-description: "The Axiom's super-soldier program, 'the Dowry'; soldiers given away with heirs in marriage-acquisitions. Kiriana's origin"
+status: provisional
+description: "The Axiom's super-soldier program, built on the stolen CHIMÈRE data; uses capable women soldiers for forced breeding. Kiriana fled it"
 aliases: ["the Dowry", "Dowry program"]
 ---
-# La Dot (The Dowry)
+# La Dot (The Axiom's program)
 
-**Canon:** [[Kiriana]] comes from an [[The Axiom|Axiom]] program.
+## Canon (from Nathan)
+- [[Kiriana]] comes from an [[The Axiom|Axiom]] program.
+- **The breeding program.** The Axiom uses its women super soldiers as breeding stock. A woman judged "capable" is made a forced consort to whichever soldier the Axiom selects. She is made to carry his child, and then the process repeats with other soldiers, for as long as the Axiom wants. The aim is a second generation of enhanced soldiers who are born, not made.
+- The women selected aren't told in advance. Kiriana was judged capable and put on that list, and she ran out of sheer fear.
 
-**Proposal:** the name and everything below.
-
-In French, *la dot* is a dowry. The Axiom acquires houses through marriage, and every Axiom marriage comes with a gift: **a Dowry**, an enhanced bodyguard who goes with the heir into the new family. Officially the Dowry protects the bride or groom. In practice, it is an Axiom weapon living inside the acquired house.
-
-## The program
-- **Built on the complete [[CHIMÈRE]] data**, which [[Ariane]] took in [[The Darse Fire]]. It's the strongest syndicate program, and it optimises for capability, not safety.
-- **Recruits adults:** debtors, convicts and the desperate. Signing up clears your debts, and the price is everything else.
-- **Conditioning:** a Dowry is conditioned to *belong to a house*. The loyalty is engineered, and it attaches to whoever holds the soldier's contract.
+## Proposal
+- **The name.** *La dot* means "dowry." The Axiom acquires houses through marriage, and every Axiom marriage comes with an enhanced bodyguard who goes with the heir into the new family. The breeding program is the same logic turned inward: the Axiom treats people as assets, and their bodies as its property.
+- **Built on the complete [[CHIMÈRE]] data** that [[Ariane]] took in [[The Darse Fire]]. It's the strongest syndicate program, and it is built for capability, not safety.
+- **Recruits adults:** debtors, convicts, the desperate. Signing up clears your debts, and the price is everything else.
+- **Conditioning:** soldiers are conditioned to belong to a house. The loyalty attaches to whoever holds the soldier's contract.
 - **Results:** devastating soldiers who are unstable, prone to excess and overkill, and haunted by the selves the program wrote over.
 
-## Kiriana and La Dot
-**Canon:** Kiriana was an Axiom soldier who tried to escape. [[Damian]] took her in and sheltered her, which set [[Dawnlight]] against the Axiom from the start.
-
-Open: whether a Dowry marriage was involved, what she was running from in particular, and how far she got before Damian found her.
-
-The Axiom considers her **stolen property** and has a standing claim on her.
-
-The central question about her, and one of the setting's: did her loyalty to {{user}} grow, or did the conditioning simply re-attach to a new owner? Her inner voice argues about exactly this.
+## Writing it
+See [[Content Lines]]. The breeding program is an atrocity in the Axiom's past and present. It's never shown on the page and never sexualised. It's the reason Kiriana runs, and the reason the player should want the Axiom to burn.

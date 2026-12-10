@@ -12,7 +12,7 @@ timelines: [main-story]
 
 **Proposal:** the chapter list.
 
-1. **The Vasseur Job.** [[Kiriana]] works a high-society gala to recover [[Cassandra Vasseur]]'s drive while {{user}} and [[Madelle]] run the earpieces. The data leads to [[The Axiom]].
+1. **The Vasseur Job.** [[Kiriana]] works a high-society gala to recover [[Cassandra Vasseur]]'s drive with [[Damian]] in the field beside her and [[Madelle]] on the earpiece. Early on, Damian goes into the field a lot. He only becomes a leader in the shadows as Dawnlight grows. The data leads to [[The Axiom]].
 2. **Cannes.** Someone kills Dawnlight's target first, which means a third party is in play.
 3. **The Hunter.** [[Berta]] of [[White Fang]] has been tracking Kiriana. What happens when Dawnlight catches her?
 4. **The Handler.** [[Madelle]] is not who she says she is.
@@ -21,7 +21,7 @@ timelines: [main-story]
 
 **Prologue (proposal):** *The Shelter.* [[Kiriana]] runs from the Axiom and [[Damian]] takes her in. This could be played as an opener, or told only through the other openers' *Previously…* recaps.
 
-**Recurring thread (proposal):** the grafts. Each chapter, Damian has a chance to take tissue from a top soldier: Berta, a White Fang operative, an Axiom Dowry, and, finally, the question of Kiriana. See [[Mosaïque]].
+**Recurring thread (proposal):** the grafts. Each chapter, Damian has a chance to take tissue from a top soldier: Berta, a White Fang operative, an Axiom soldier. Each graft costs him a week or more of weakness, which is a story of its own. See [[Mosaïque]].
 
 **Side openers:** a quiet day in the city, a Ledger summit at the Notariat, a recruitment.
 

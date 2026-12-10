@@ -6,7 +6,7 @@ aliases: ["Notariat", "the notaries"]
 ---
 # The Notariat
 
-**Proposal.** This reworks the source's neutral venue owner, the "Golden Bulls."
+**Proposal.** This reworks the source's neutral venue owner, the "Golden Bulls." Nathan still calls them the Golden Bulls, and they're a candidate for the second major antagonist: a neutral party that isn't. See [[Open Questions#Antagonists]].
 
 In France a *notaire*'s office keeps the binding records of property, marriage and inheritance. The underworld's notaries keep the binding record of people.
 

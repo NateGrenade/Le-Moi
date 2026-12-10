@@ -1,28 +1,32 @@
 ---
-status: provisional
-description: "Dawnlight's program: splicing the DNA of the best soldiers into one body, repeatedly. Damian is its best product. Banned by the Axiom"
+status: canon
+description: "Dawnlight's program: splicing one trait at a time from the best soldiers into one body. Brutal integration, hard ceilings. Banned by the Axiom"
 aliases: ["Mosaique", "the splice", "grafting"]
 ---
 # Mosaïque (Dawnlight's program)
 
-**The name is a proposal.** *Mosaicism* is the real genetic term for a body whose cells carry more than one genome, and a mosaic is one picture built from other people's pieces. Nathan hasn't named it yet.
+The name is canon. *Mosaicism* is the genetic term for one body whose cells carry more than one genome. A mosaic is one picture made from other people's pieces.
 
 ## Canon (from Nathan)
-- Dawnlight has its own small, rough program, an offshoot of [[The Axiom]]'s.
+- **What it is:** Dawnlight's small, rough program, an offshoot of [[The Axiom]]'s.
 - **The idea:** mash together the DNA of the best soldiers, and augment yourself again and again.
-- **Why the Axiom killed it:** super-soldier genetics are worth their weight in gold in this economy. A simple process that lets anyone steal the best formulas and add them to themselves is a huge risk to the fragile balance of power.
-- **The stalemate logic:** if everyone has the best DNA, nobody has the best DNA. The result is a permanent stalemate, or worse, the syndicates lose their edge and are eventually crushed.
-- **The parallel:** the Axiom fears Dawnlight's program the way France fears the syndicates having super soldiers. Each fears that innovation stops being a way to win.
-- **[[Damian]]** started as an average soldier and is its best product.
+- **Why the Axiom killed it:** super-soldier genetics are worth their weight in gold in this economy. A simple process that lets anyone steal the best formulas and add them to themselves is a huge risk to the fragile balance of power. If everyone has the best DNA, nobody has the best DNA. The result is a permanent stalemate, or worse, the syndicates lose their edge and are eventually crushed.
+- **The parallel:** the Axiom fears Dawnlight's program the way France fears the syndicates having super soldiers. In both cases, the fear is that innovation stops being a way to win.
+- **Its best product:** [[Damian]], once an average soldier.
+
+## Rules (canon)
+1. **One trait per donor.** Each donor gives one trait: strength, *or* speed, *or* reaction, *or* intellect, and so on. Taking several traits from the same person means separate batches and enough tissue for each.
+2. **Integration is brutal.** The new DNA doesn't settle smoothly: the body literally has to attack itself to make it work. Each graft takes **a week or more**, and the soldier is heavily weakened the whole time.
+3. **Returns diminish to a ceiling.** Ten strength grafts make you a lot stronger. A hundred won't make you ten times stronger than that; for strength alone, they'd add almost nothing over ten. There is a ceiling you can actually reach.
+
+## What the rules mean for play
+- **Every graft is a story beat:** get a sample, then survive a week of weakness while the city hunts you.
+- **Damian chooses one trait per person,** so he has to decide what he wants each donor for.
+- **He stays an underdog for a long time.** Late-game Damian can be something of a power fantasy, but the ceilings still hold.
 
 ## Ideas to consider (status: proposal)
-- **The Axiom's hypocrisy.** The Axiom did exactly this to the state. It leaked scraps of [[CHIMÈRE]]'s research to its rivals on purpose, so that an armed underworld would force a stalemate (see [[The Darse Fire]]). It knows how well proliferation works, because it is the house that used it. Now someone is doing it to them.
-- **Collecting is hard.** Every enhanced soldier is engineered to shed very little genetic material (see [[Baseline Enhancement]]). A hair from a crime scene isn't enough. Damian needs real tissue, which means getting close to the best soldiers in the city, and those soldiers kill people who get close. That turns every graft into a job, and makes a good engine for openers.
-- **[[The Ledger]] becomes a shopping list.** The underworld ranks its best operatives publicly. Damian reads that list differently from everyone else.
-- **Costs.** Without costs, Damian becomes unbeatable and the stakes vanish. Some candidates:
-  - each graft needs weeks of recovery;
-  - the body rejects grafts, so there's a running drug regimen and a supply line to protect;
-  - grafts don't simply stack, so the tenth strength graft adds much less than the first;
-  - **echoes**: alongside the strength comes something of the donor, such as a habit, a craving, an accent, or a flinch. This is the central tension made physical.
-- **Insurance.** Why hasn't the Axiom simply killed him? Perhaps the process is held behind a dead man's switch: if Damian dies, the method goes out to every house in the city, which is the exact outcome the Axiom fears most.
-- **[[The Revenant]]** wants to make every program his own. A process that takes the best from every soldier would be the greatest prize of all.
+- **Collecting is hard.** Enhanced soldiers are engineered to shed very little genetic material (see [[Baseline Enhancement]]). A hair from a crime scene won't do. Damian needs real tissue, which means getting close to the best soldiers in the city, and they kill people who get close.
+- **[[The Ledger]] becomes a shopping list.** The underworld publicly ranks its best operatives, and Damian reads that list differently from everyone else.
+- **Echoes.** Each graft brings something of the donor along with the trait: a habit, a craving, an accent, a flinch. This makes the central tension physical.
+- **The Axiom's hypocrisy.** The Axiom forced the state into a stalemate by deliberately seeding rivals with [[CHIMÈRE]]'s stolen research (see [[The Darse Fire]]). Now it fears having the same thing done to it.
+- **What each power wants from it:** see [[Open Questions#Antagonists]].

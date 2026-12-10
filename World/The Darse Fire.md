@@ -10,7 +10,7 @@ description: "2027: the 'industrial accident' that covered the CHIMÈRE leak; en
 In 2027 a chemical fire broke out in a bonded warehouse on La Darse, the old dock basin of [[Sainte-Véronique]]. Forty-one people died. It was ruled an industrial accident, and the company responsible was fined and dissolved.
 
 ## The truth
-The warehouse was a [[CHIMÈRE]] research annex. The fire was set to cover an exfiltration by a mole inside the program, codename **[[Ariane]]**, who worked for [[The Axiom]].
+The warehouse was a [[CHIMÈRE]] research annex. The fire was set to cover an exfiltration by a mole inside the program, **[[Ariane]]**, who worked for [[The Axiom]]. Afterwards she became the Phantasm **Secrète**.
 
 - **What left the building:** the core research data, compound samples, and the program's test protocols. The fire destroyed CHIMÈRE's own backups.
 - **The bodies:** forty-one dead, one of them never identified. The official record lists Ariane among the dead.
