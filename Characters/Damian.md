@@ -18,11 +18,11 @@ aliases: ["{{user}}"]
 - **Surviving the Axiom:** it tried to kill him, and he escaped. He's slippery and crafty, and the Axiom doesn't have the resources to send ten soldiers after one man. It would have to find him first. As soon as he realised he was in danger, he set up a **dead man's switch**: if he dies, the Mosaïque process goes out to every house in the city. Now he's hard to kill on a whim.
 - **His goal:** collect DNA from the greatest super soldiers and take the best genetics in every field. **"A super soldier among super soldiers."** He's a "himself, right now, right here" kind of man who cares about climbing the ranks and taking control of the city.
 - **Kiriana:** he had never met her. They met by pure chance on **14 February 2045**, when she was running from the Axiom. He took her in and sheltered her.
-- **His one graft:** when the story opens he has spliced in exactly one, **Kiriana's**. It was the price she paid to be "saved."
+- **His one graft:** when the story opens he has spliced in exactly one, **Kiriana's**. It was the price she paid to be "saved." **He made it the price, and he took it by force. She complied.**
 - **What he knows:** he knows *of* [[Xenna]], who is a real big dog. At the start he knows nothing about [[Ariane]].
 - **His role over time:** he works in the field a lot at first. As Dawnlight grows he moves toward leading from the shadows.
 - **His arc in power:** he's an underdog for a long while, because he is uniquely wrecking his own body. Late-game versions of him can be a bit of a power fantasy, but he still has limits. The real challenge is [[The Revenant]].
-- **Ledger grade:** to be settled after [[The Ledger]]'s grades are.
+- **Ledger grade (proposal):** a **Footnote** when the story opens. See [[The Ledger#Grades of the main cast]].
 
 ## The central tension (canon)
 He literally rips his own DNA apart and replaces it with other people's, for no purpose but better "stats" and abilities, with no regard for who he fundamentally is.
@@ -33,10 +33,19 @@ He is [[Themes|the theme]] in its purest form. A [[The Ledger#Phantasm|Phantasm]
 
 **His path is the theme too.** He starts as a man in the field with a name and a face. He ends as a shadow who leads, which is the rise of the Ledger lived out.
 
-## The price (canon, with a proposal reading)
-Kiriana fled a house that wanted her body for its genes (see [[Kiriana]]). The price of her shelter was her genes. **(Proposal)** Neither of them may want to look at that too closely.
+## The price, and the arc (canon)
+[[Kiriana]] fled a house that wanted her body for its genes. Damian made the price of her shelter her DNA, took it by force, and she complied.
 
-Open: did he name the price, or did she offer it? Which trait did he take?
+**That's the bad start the story is about.** Either he gives in to the greed for more power and more DNA, or he sees beyond it.
+
+**(Proposal)**
+- **He did to her, on a small scale, what the Axiom planned to do.** He will have to see that, or refuse to.
+- **Danger sense couldn't have warned her.** It only covers physical, immediate danger, and a man who offers shelter isn't one.
+- **The two ends of his arc:**
+  - *Succumbing* looks like the Axiom: people as stock, the self as stats.
+  - *Seeing beyond* might mean asking donors, or paying them back, or a day when he refuses a graft he could have taken.
+
+Open: which trait he took from her.
 
 ## Four layers (status: proposal)
 - **Name:** Damian. For now, it's still the one thing that's entirely his.

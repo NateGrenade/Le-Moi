@@ -6,7 +6,9 @@ aliases: ["Notariat", "the notaries"]
 ---
 # The Notariat
 
-**Proposal.** This reworks the source's neutral venue owner, the "Golden Bulls." Nathan still calls them the Golden Bulls, and they're a candidate for the second major antagonist: a neutral party that isn't. See [[Open Questions#Antagonists]].
+**Canon:** the Notariat replaces the source's "Golden Bulls" as the neutral house. It's a candidate for the second major antagonist: a neutral party that isn't.
+
+**Canon (from the workshop):** what the Notariat is really "neutral" about is that nobody should ever win. A permanent stalemate makes the referee permanent. It may secretly want [[Mosaïque]] to spread everywhere, which makes it a tempting false ally against [[The Axiom]].
 
 In France a *notaire*'s office keeps the binding records of property, marriage and inheritance. The underworld's notaries keep the binding record of people.
 

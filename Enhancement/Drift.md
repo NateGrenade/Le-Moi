@@ -1,31 +1,44 @@
 ---
-status: provisional
-description: "The 'sprinkle of magic': rare unnatural abilities in the greatest soldiers. Bends perception, never physics"
+status: canon
+description: "The 'sprinkle of magic': rare, imperfect abilities in the greatest soldiers. Each takes effort or has hard limits"
 ---
 # Drift
 
-**Canon:**
+## Canon (from Nathan)
 - There is a sprinkle of magic. It isn't a formal magic system, and there is nothing to go wild with.
 - The greatest soldiers begin to show somewhat unnatural abilities. The best of the best have only a few.
-- Each ability needs a defined power set and a typical ceiling.
+- **Nothing is perfect.** Every Drift either takes real effort or has hard limits, and usually both.
 
-**Proposal:** the name "Drift" and the rules below. The soldier is drifting away from being human.
+**Provisional:** the name "Drift" (the soldier is drifting away from being human) and the rules below.
 
-## Rules
-1. **Drift bends perception, never physics.** No projectiles, elements, flight or telekinesis.
-2. **It appears only at the top.** It's rare at [[The Ledger|Rumour]] grade and common only at Myth and above. Most people who have Drift have one ability; a [[The Ledger#Phantasm|Phantasm]] has two or three at most.
+## Rules (provisional)
+1. **Drift stretches a body. It never breaks physics.** It sharpens senses, hardens flesh, and bends light around skin. There are no projectiles, elements, flight or telekinesis.
+2. **It appears only at the top.** It's rare at [[The Ledger|Rumour]] and common only at Myth and above. Most people with Drift have one ability; a [[The Ledger#Phantasm|Phantasm]] has two or three at most.
 3. **It grows as the self erodes.** The less of the person is left, the more the world bends around them. This is [[Themes|the theme]] made literal.
 4. **The first symptom is mirror lag.** For a moment, the soldier doesn't recognise their own reflection.
 5. **Nobody understands it.** No program designed it. [[CHIMÈRE]] calls it an "anomaly," and some syndicates treat it as a trade secret.
 
-## Candidate Drifts (to settle)
-| Drift | What it does | Usual ceiling | Counter |
-|---|---|---|---|
-| **Keen** | Superhuman hearing | Heartbeats across a room, or one voice through a crowd. Not across a city. | Noise, and the pain of loud sounds |
-| **Spectral sight** | Infrared, ultraviolet, or true dark vision | One band per person | Flash, and overload |
-| **Pale** | Half-invisibility: attention slides off you while you're still or moving slowly | Seconds to minutes | Sudden motion, sustained deliberate focus, and **cameras and sensors** |
-| **The Long Second** | Slowed time perception in bursts | A few seconds | Each use costs something physical, like nosebleeds or a crash |
-| **Tell** | You feel intent, such as a gun aimed at you or a lie being prepared | Direction, not details | Calm, or genuine indifference |
-| **Smudge** | Your face won't stick in memory: witnesses describe you differently, and people misremember photos of you | Passive | Biometrics and records |
+## The catalogue
+The abilities and their limits are canon. The counters are proposals.
 
-Pale and Smudge are why [[Sainte-Véronique]]'s camera network matters. Technology is the natural counter to Drift.
+| Drift | What it does | Limits (canon) | Counters (proposal) |
+|---|---|---|---|
+| **Cloaking** | Near-invisibility | It takes effort and isn't perfect. Moving makes the air around you look distorted or strange, and how much depends on your ability. It helps, but you are never truly invisible. | Rain, smoke, dust; the effort of holding it; IR vision, if the cloak hides light but not body heat. |
+| **Danger sense** | A warning of physical danger | Only **physical, immediate** danger: a gun on you, a fall, a blade. It never warns of emotional danger, a betrayal, or danger to someone else. | Anything slow, or anything that isn't a threat until it's too late. **It can't catch a mole.** |
+| **UV/IR vision** | Sight in ultraviolet or infrared | It can't see through thick surfaces. | Flashes, glare, thermal blankets, and walls. |
+| **Acute senses** | Superhuman hearing, smell and touch | Still range-limited: heartbeats across a room, not across a city. | Noise, strong smells, and overload. Loud means painful. |
+| **Adhesion** | Clinging to and crawling on surfaces far better than a human can; flat surfaces don't stop you | It takes effort. It doesn't let you easily hold your full weight, and you can't scale a building like a spider. | Wet, oily or dusty surfaces, and fatigue. |
+| **Regeneration** | Fast healing | A few minutes to a few days, depending on the wound. It can't save you from certain death: bleeding out is still bleeding out. | Blood loss, speed of damage, and **(proposal)** limbs don't grow back; healing costs food and runs a fever. |
+| **Empathy** *(maybe)* | A rough emotional profile of a person, read from the chemicals they release and very subtle visual cues | Limited to what you can see, hear and smell. | Distance, masks, perfume, crowds, and a liar who is genuinely calm. |
+
+### Also on the table (proposal)
+These are earlier ideas, kept in case Nathan wants them:
+- **The Long Second:** time seems to slow in short bursts, lasting a few seconds. Each use costs something physical, like a nosebleed or a crash afterwards.
+- **Smudge:** your face won't stick in memory. Witnesses describe you differently, and people misremember photos of you. It's the theme as a power, and **biometrics and records** are its counter.
+
+**Technology is the natural counter to Drift.** IR cameras catch cloakers, and records catch Smudges. That is why [[Sainte-Véronique]]'s camera network matters.
+
+## Drift and Mosaïque (open)
+Can [[Damian]] take a Drift from a donor, as one of the traits in [[Mosaïque]]?
+
+**Proposal:** no. Drift isn't in the genes, so you can't splice it. What causes it is the erosion of the self, and nobody erodes himself faster than Damian. His Drift will come anyway, and early. When it does, it may come out looking like one of his donors'.

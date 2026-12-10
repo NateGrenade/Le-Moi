@@ -19,7 +19,7 @@ The fundamentals of living in [[Sainte-Véronique]] are lies, deceit, espionage 
 - **[[Drift]]**: the further a soldier drifts from themselves, the more unnatural they become. The first symptom is failing to recognise your own reflection.
 - **[[The Revenant]]**: the endpoint. A Phantasm gives up the self by choice; he had his taken. Animosity is the last thing that's his.
 - **[[Sainte-Véronique]]**: the city has a false self too. It presents a glittering, safe success story, while syndicates own everything underneath.
-- **[[Damian]]**: the purest form. He tears out his own DNA and replaces it with other people's, for nothing but strength. *At what point does Damian stop thinking of himself as Damian?*
+- **[[Damian]]**: the purest form. His arc runs from a forced first graft (Kiriana's) to a choice between greed and seeing beyond it. He tears out his own DNA and replaces it with other people's, for nothing but strength. *At what point does Damian stop thinking of himself as Damian?*
 - **[[Kiriana]]**: her loyalty might be love, or it might be conditioning that latched onto a new owner. She doesn't know which.
 
 ## Writing tools (status: proposal)
